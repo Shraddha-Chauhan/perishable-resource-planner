@@ -1,0 +1,17 @@
+# Node.js
+node_modules/
+.env
+.DS_Store
+dist/
+.next/
+
+# Python
+__pycache__/
+*.py[cod]
+venv/
+.venv/
+.env.*
+
+# IDE
+.vscode/
+.idea/
